@@ -9,7 +9,7 @@ This repository serves as a central directory for the three standalone Quickshel
 | Widget | Repository | Description |
 |---|---|---|
 | **quickScreenShot** | [CheikhNaro/quickScreenShot](https://github.com/CheikhNaro/quickScreenShot) | Wayland screenshot & screen-capture overlay with region/window/screen selection, annotation support, and automatic Noctalia color sync. |
-| **quickPaper** | [CheikhNaro/quickPaper](https://github.com/CheikhNaro/quickPaper) | Keyboard-driven slanted wallpaper carousel with parallel thumbnail caching, live `fzf` filtering, blur control, and Noctalia theme integration. |
+| **quickPaper** | [CheikhNaro/quickPaper](https://github.com/CheikhNaro/quickPaper) | Keyboard-driven slanted wallpaper carousel with parallel thumbnail caching, live `fzf` filtering, blur control, and Noctalia theme integration. Pairs with [CheikhNaro/Wallpapers](https://github.com/CheikhNaro/Wallpapers). |
 | **quickSoundWave** | [CheikhNaro/quickSoundWave](https://github.com/CheikhNaro/quickSoundWave) | Audio-reactive bottom-pinned "mountain wave" spectrum visualizer powered by `cava` with live Noctalia palette synchronization. |
 
 ## Quick Install
